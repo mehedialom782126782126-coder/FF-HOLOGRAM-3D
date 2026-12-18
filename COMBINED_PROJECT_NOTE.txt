@@ -1,0 +1,6 @@
+FF HOLOGRAM 3D — COMBINED PROJECT
+
+This single archive consolidates the project files from the earlier FF_HOLOGRAM_3D_Project.zip and the updated Termux Build V3 package.
+The updated V3 files are kept as the final version because they include the Aim Practice demo and the GitHub Actions APK build workflow.
+
+Upload/extract this archive's CONTENTS to your GitHub repository (not the ZIP file itself). Include the hidden .github/workflows/android.yml file.
